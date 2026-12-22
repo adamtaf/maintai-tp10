@@ -75,7 +75,7 @@ def meilleur_seuil(lignes: list[dict]) -> dict:
 def seuil_theorique(cout_panne: float, cout_alerte: float) -> float:
     """Le seuil qui minimise le coût si les probabilités du modèle sont justes (bien calibrées)."""
     # TP10 · sprint 1 : alerter vaut la peine quand p × cout_panne > (1 - p) × cout_alerte. Résolvez pour p.
-    return round(cout_alerte / (cout_alerte + cout_panne), 3)
+    return cout_alerte / (cout_alerte + cout_panne)
 
 
 def main(argv: list[str] | None = None) -> dict:
